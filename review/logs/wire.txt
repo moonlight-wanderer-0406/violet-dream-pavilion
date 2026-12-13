@@ -1,0 +1,9 @@
+00:01.828  blend            | Read blend: "C:\Users\尹思源\real-time running 3D scene\scenes\violet-dream-pavilion\blender\Iris.blend"
+00:03.656  render           | Saved: 'C:\Users\尹思源\real-time running 3D scene\scenes\violet-dream-pavilion\review\materials\wire_front.png'
+00:03.750  render           | Saved: 'C:\Users\尹思源\real-time running 3D scene\scenes\violet-dream-pavilion\review\materials\wire_right.png'
+00:03.844  render           | Saved: 'C:\Users\尹思源\real-time running 3D scene\scenes\violet-dream-pavilion\review\materials\wire_top.png'
+00:03.922  render           | Saved: 'C:\Users\尹思源\real-time running 3D scene\scenes\violet-dream-pavilion\review\materials\wire_three_quarter.png'
+@@JSON@@{"ok":true,"sheet":"C:\\Users\\\u5c39\u601d\u6e90\\real-time running 3D scene\\scenes\\violet-dream-pavilion/review/materials/wire.png","views":["C:\\Users\\\u5c39\u601d\u6e90\\real-time running 3D scene\\scenes\\violet-dream-pavilion/review/materials/wire_front.png","C:\\Users\\\u5c39\u601d\u6e90\\real-time running 3D scene\\scenes\\violet-dream-pavilion/review/materials/wire_right.png","C:\\Users\\\u5c39\u601d\u6e90\\real-time running 3D scene\\scenes\\violet-dream-pavilion/review/materials/wire_top.png","C:\\Users\\\u5c39\u601d\u6e90\\real-time running 3D scene\\scenes\\violet-dream-pavilion/review/materials/wire_three_quarter.png"],"layout":"2x2","order":["front","right","top","three_quarter"]}
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit

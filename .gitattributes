@@ -1,0 +1,14 @@
+* text=auto
+
+# 导出数据需与 Blender 重导逐字节一致，禁止换行转换
+assets/** -text
+
+*.glb binary
+*.blend binary
+*.png binary
+*.jpg binary
+*.zip binary
+
+# 构建产物不参与语言统计与 diff
+dist/** linguist-generated=true -diff
+package-lock.json -diff

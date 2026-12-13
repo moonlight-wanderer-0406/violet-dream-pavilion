@@ -1,0 +1,41 @@
+# 依赖与缓存
+node_modules/
+cache/
+.checkpoints/
+__pycache__/
+*.pyc
+
+# 构建中间文件
+*.stage
+*.blend1
+*.blend2
+
+# 工程包体积超过 GitHub 100 MB 上限，发布到 Releases
+dist/*.zip
+
+# 测试过程产物：只保留文档引用的报告、日志与对照图
+review/*
+!review/*.md
+!review/optimization/
+!review/comparisons/
+!review/blockout/
+!review/logs/
+!review/materials/
+review/materials/*.html
+!review/screenshots/
+review/screenshots/*
+!review/screenshots/Home.png
+!review/screenshots/details-*.jpg
+!review/controls-chrome/
+review/controls-chrome/*
+!review/controls-chrome/test.json
+!review/controls-msedge/
+review/controls-msedge/*
+!review/controls-msedge/test.json
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,9 @@
+00:01.906  blend            | Read blend: "C:\Users\尹思源\real-time running 3D scene\scenes\violet-dream-pavilion\blender\Pavilion.blend"
+Left_Upper 50 0 [{'where': ['Left_Upper_Aurora', 'Left_Upper_Aurora'], 'point': [-8.825236320495605, -6.289168834686279, 6.1815996170043945], 'maximum_plane_distance_mm': 0.2559566928539425, 'normal_dot': 0.9999952167272568}]
+Left_Lower 41 0 [{'where': ['Left_LowerFiligree_Champagne', 'Left_LowerFiligree_Inlay'], 'point': [-13.515070915222168, -6.4598846435546875, 6.716076850891113], 'maximum_plane_distance_mm': 0.380195677280426, 'normal_dot': 0.999968446791172}]
+Right_Upper 44 0 [{'where': ['Right_Upper_Aurora', 'Right_Upper_Aurora'], 'point': [8.825236320495605, -6.2494659423828125, 6.1815996170043945], 'maximum_plane_distance_mm': 0.24248266709037125, 'normal_dot': 0.9999957233667374}]
+Right_Lower 41 0 [{'where': ['Right_LowerFiligree_Champagne', 'Right_LowerFiligree_Inlay'], 'point': [13.515071868896484, -6.4598846435546875, 6.716076850891113], 'maximum_plane_distance_mm': 0.38019660860300064, 'normal_dot': 0.9999685436487198}]
+Viola 10 0 [{'where': ['Viola3_Viola', 'Viola3_Viola'], 'point': [-4.059630393981934, -13.91399097442627, 0.6372182369232178], 'maximum_plane_distance_mm': 0.6826766766607761, 'normal_dot': 0.9993932247161865}]
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit

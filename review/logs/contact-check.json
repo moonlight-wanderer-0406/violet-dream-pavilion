@@ -1,0 +1,2430 @@
+{
+  "Left_Upper": [
+    {
+      "where": [
+        "Left_Upper_Aurora",
+        "Left_Upper_Aurora"
+      ],
+      "point": [
+        -8.825236320495605,
+        -6.289168834686279,
+        6.1815996170043945
+      ],
+      "maximum_plane_distance_mm": 0.2559566928539425,
+      "normal_dot": 0.9999952167272568
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Inlay",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -12.467742919921875,
+        -7.019016265869141,
+        10.975656509399414
+      ],
+      "maximum_plane_distance_mm": 0.9018406271934509,
+      "normal_dot": 0.9999914169311523
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Inlay",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -12.476167678833008,
+        -7.009436130523682,
+        10.99296760559082
+      ],
+      "maximum_plane_distance_mm": 0.9301751852035522,
+      "normal_dot": 0.9999939650297165
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Inlay"
+      ],
+      "point": [
+        -9.361519813537598,
+        -6.800013542175293,
+        7.163850784301758
+      ],
+      "maximum_plane_distance_mm": 1.0454272851347923,
+      "normal_dot": 0.999969957396388
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Inlay",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -9.340059280395508,
+        -6.796530723571777,
+        7.161831855773926
+      ],
+      "maximum_plane_distance_mm": 1.0454272851347923,
+      "normal_dot": 0.99996283557266
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Inlay"
+      ],
+      "point": [
+        -10.195516586303711,
+        -7.4327216148376465,
+        8.133376121520996
+      ],
+      "maximum_plane_distance_mm": 1.1897310614585876,
+      "normal_dot": 0.9999650861136615
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -10.962539672851562,
+        -7.914239883422852,
+        8.62353229522705
+      ],
+      "maximum_plane_distance_mm": 1.222558319568634,
+      "normal_dot": 0.999975844664732
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -10.979676246643066,
+        -7.913060665130615,
+        8.620650291442871
+      ],
+      "maximum_plane_distance_mm": 1.222558319568634,
+      "normal_dot": 0.999967845127685
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Inlay",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -9.937414169311523,
+        -7.312093734741211,
+        7.832683086395264
+      ],
+      "maximum_plane_distance_mm": 1.421067863702774,
+      "normal_dot": 0.9999607880599797
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -11.415538787841797,
+        -7.985615253448486,
+        8.953104019165039
+      ],
+      "maximum_plane_distance_mm": 1.5043035382404923,
+      "normal_dot": 0.9999631373211741
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Inlay"
+      ],
+      "point": [
+        -11.322967529296875,
+        -7.710061073303223,
+        9.175230979919434
+      ],
+      "maximum_plane_distance_mm": 1.5417387476190925,
+      "normal_dot": 0.9999788367422298
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -12.78170394897461,
+        -6.774421691894531,
+        11.537681579589844
+      ],
+      "maximum_plane_distance_mm": 1.6451533883810043,
+      "normal_dot": 0.999795138835907
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -12.78170394897461,
+        -6.546421051025391,
+        11.537681579589844
+      ],
+      "maximum_plane_distance_mm": 1.6457606106996536,
+      "normal_dot": 0.9997948855161667
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Inlay",
+        "Left_Upper_Aurora"
+      ],
+      "point": [
+        -16.39480972290039,
+        -4.820958137512207,
+        7.815928936004639
+      ],
+      "maximum_plane_distance_mm": 1.6993159078992903,
+      "normal_dot": 0.9999452885349456
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -11.385812759399414,
+        -7.979180335998535,
+        8.921735763549805
+      ],
+      "maximum_plane_distance_mm": 1.7047164728865027,
+      "normal_dot": 0.9999593100510538
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Inlay"
+      ],
+      "point": [
+        -11.449487686157227,
+        -7.7225871086120605,
+        9.279818534851074
+      ],
+      "maximum_plane_distance_mm": 1.8259668722748756,
+      "normal_dot": 0.9999697152525187
+    },
+    {
+      "where": [
+        "Left_Upper_Aurora",
+        "Left_Upper_Aurora"
+      ],
+      "point": [
+        -8.727903366088867,
+        -6.201244354248047,
+        5.902924537658691
+      ],
+      "maximum_plane_distance_mm": 1.8349721212871373,
+      "normal_dot": 0.9999216198921204
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Inlay",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -11.461490631103516,
+        -7.724173069000244,
+        9.293190956115723
+      ],
+      "maximum_plane_distance_mm": 1.9227713346481323,
+      "normal_dot": 0.9999750158749521
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Inlay",
+        "Left_Upper_Aurora"
+      ],
+      "point": [
+        -16.383935928344727,
+        -4.825929641723633,
+        7.816849708557129
+      ],
+      "maximum_plane_distance_mm": 2.1563814661931247,
+      "normal_dot": 0.9998727013553435
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -12.779396057128906,
+        -7.118510723114014,
+        10.923380851745605
+      ],
+      "maximum_plane_distance_mm": 2.8512883000075817,
+      "normal_dot": 0.9999569550855085
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Inlay"
+      ],
+      "point": [
+        -12.555830001831055,
+        -7.430113792419434,
+        10.407611846923828
+      ],
+      "maximum_plane_distance_mm": 2.918098121881485,
+      "normal_dot": 0.9999419683590531
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Antique",
+        "Left_UpperFiligree_Antique"
+      ],
+      "point": [
+        -17.1769962310791,
+        -6.049786567687988,
+        12.552751541137695
+      ],
+      "maximum_plane_distance_mm": 3.295077010989189,
+      "normal_dot": 0.9998634941875935
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Antique",
+        "Left_UpperFiligree_Antique"
+      ],
+      "point": [
+        -17.1769962310791,
+        -5.9471659660339355,
+        12.552751541137695
+      ],
+      "maximum_plane_distance_mm": 3.2973717898130417,
+      "normal_dot": 0.9998632930219173
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Inlay",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -9.482540130615234,
+        -6.8877387046813965,
+        7.374722957611084
+      ],
+      "maximum_plane_distance_mm": 3.4052301198244095,
+      "normal_dot": 0.9999163942411542
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -10.738908767700195,
+        -7.852266311645508,
+        8.425262451171875
+      ],
+      "maximum_plane_distance_mm": 3.79338301718235,
+      "normal_dot": 0.9998747660429217
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Inlay",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -10.487732887268066,
+        -7.533585548400879,
+        8.420356750488281
+      ],
+      "maximum_plane_distance_mm": 4.243777133524418,
+      "normal_dot": 0.999897614470683
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -11.683511734008789,
+        -8.005651473999023,
+        9.133237838745117
+      ],
+      "maximum_plane_distance_mm": 4.246107768267393,
+      "normal_dot": 0.9998509110882878
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Inlay"
+      ],
+      "point": [
+        -11.856144905090332,
+        -7.738755702972412,
+        9.5672025680542
+      ],
+      "maximum_plane_distance_mm": 4.608763847500086,
+      "normal_dot": 0.9998877253383398
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Inlay",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -9.881434440612793,
+        -7.093779563903809,
+        7.910957336425781
+      ],
+      "maximum_plane_distance_mm": 4.618428647518158,
+      "normal_dot": 0.999911998398602
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Inlay",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -11.851386070251465,
+        -7.740729808807373,
+        9.577030181884766
+      ],
+      "maximum_plane_distance_mm": 4.637684440240264,
+      "normal_dot": 0.9998800689354539
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Inlay",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -12.560422897338867,
+        -6.569649696350098,
+        11.348573684692383
+      ],
+      "maximum_plane_distance_mm": 4.664137959480286,
+      "normal_dot": 0.999960157845635
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Inlay",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -12.552129745483398,
+        -6.570380687713623,
+        11.357938766479492
+      ],
+      "maximum_plane_distance_mm": 4.678415134549141,
+      "normal_dot": 0.9999603249016218
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -8.980304718017578,
+        -6.408196449279785,
+        6.567412853240967
+      ],
+      "maximum_plane_distance_mm": 4.871640354394913,
+      "normal_dot": 0.9998987689614296
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Inlay",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -12.357040405273438,
+        -6.877676010131836,
+        10.895626068115234
+      ],
+      "maximum_plane_distance_mm": 4.9156686291098595,
+      "normal_dot": 0.99994690825406
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Inlay",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -12.348916053771973,
+        -6.878755569458008,
+        10.90510368347168
+      ],
+      "maximum_plane_distance_mm": 4.93316724896431,
+      "normal_dot": 0.9999472229828825
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Antique",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -21.879135131835938,
+        -2.5766115188598633,
+        16.733829498291016
+      ],
+      "maximum_plane_distance_mm": 5.292827263474464,
+      "normal_dot": 0.9999118596315384
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Antique"
+      ],
+      "point": [
+        -21.762020111083984,
+        -2.645897388458252,
+        16.712875366210938
+      ],
+      "maximum_plane_distance_mm": 5.488969385623932,
+      "normal_dot": 0.9999231770634651
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -9.577444076538086,
+        -7.593115329742432,
+        6.922003746032715
+      ],
+      "maximum_plane_distance_mm": 5.7302889181301,
+      "normal_dot": 0.9993462869897485
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -8.883563995361328,
+        -6.299624919891357,
+        6.305541515350342
+      ],
+      "maximum_plane_distance_mm": 6.470315158367157,
+      "normal_dot": 0.9998154416680336
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -11.761146545410156,
+        -8.006383895874023,
+        9.173502922058105
+      ],
+      "maximum_plane_distance_mm": 6.6719925962388515,
+      "normal_dot": 0.9997202847152948
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -12.437536239624023,
+        -7.156219482421875,
+        10.662731170654297
+      ],
+      "maximum_plane_distance_mm": 6.703830324113369,
+      "normal_dot": 0.9998665691819042
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Inlay",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -12.203252792358398,
+        -7.457681655883789,
+        10.162816047668457
+      ],
+      "maximum_plane_distance_mm": 6.775930349249393,
+      "normal_dot": 0.9998272964730859
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -10.684532165527344,
+        -7.837308406829834,
+        8.382015228271484
+      ],
+      "maximum_plane_distance_mm": 6.872703554108739,
+      "normal_dot": 0.9996554618701339
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Inlay",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -9.6742525100708,
+        -7.001976013183594,
+        7.662392616271973
+      ],
+      "maximum_plane_distance_mm": 7.051441818475723,
+      "normal_dot": 0.9998090453445911
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Inlay",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -9.609675407409668,
+        -6.965305328369141,
+        7.566059112548828
+      ],
+      "maximum_plane_distance_mm": 7.323987782001495,
+      "normal_dot": 0.9997907364740968
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Inlay",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -12.210147857666016,
+        -7.732410907745361,
+        9.810178756713867
+      ],
+      "maximum_plane_distance_mm": 8.076470345258713,
+      "normal_dot": 0.9997229501605034
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Inlay"
+      ],
+      "point": [
+        -10.771441459655762,
+        -7.611849784851074,
+        8.689407348632812
+      ],
+      "maximum_plane_distance_mm": 8.081613574177027,
+      "normal_dot": 0.9997394584934227
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Inlay"
+      ],
+      "point": [
+        -12.405771255493164,
+        -7.4437713623046875,
+        10.298103332519531
+      ],
+      "maximum_plane_distance_mm": 8.194036781787872,
+      "normal_dot": 0.9997800681740046
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Inlay",
+        "Left_UpperFiligree_Champagne"
+      ],
+      "point": [
+        -10.367961883544922,
+        -7.494729042053223,
+        8.300528526306152
+      ],
+      "maximum_plane_distance_mm": 11.175751220434904,
+      "normal_dot": 0.9995371324475855
+    },
+    {
+      "where": [
+        "Left_UpperFiligree_Champagne",
+        "Left_UpperFiligree_Inlay"
+      ],
+      "point": [
+        -11.682538986206055,
+        -7.734922409057617,
+        9.441542625427246
+      ],
+      "maximum_plane_distance_mm": 11.253660544753075,
+      "normal_dot": 0.9995507271960378
+    }
+  ],
+  "Left_Lower": [
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.515070915222168,
+        -6.4598846435546875,
+        6.716076850891113
+      ],
+      "maximum_plane_distance_mm": 0.380195677280426,
+      "normal_dot": 0.999968446791172
+    },
+    {
+      "where": [
+        "Left_Lower_Aurora",
+        "Left_Lower_Aurora"
+      ],
+      "point": [
+        -11.651504516601562,
+        -7.324794769287109,
+        6.52854061126709
+      ],
+      "maximum_plane_distance_mm": 0.47295354306697845,
+      "normal_dot": 0.9999836273491383
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.507566452026367,
+        -6.459482192993164,
+        6.703548431396484
+      ],
+      "maximum_plane_distance_mm": 0.48594962572678924,
+      "normal_dot": 0.9999793767929077
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -12.977041244506836,
+        -6.73199987411499,
+        6.691370010375977
+      ],
+      "maximum_plane_distance_mm": 0.5511189810931683,
+      "normal_dot": 0.9999455362558365
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -12.986038208007812,
+        -6.725196838378906,
+        6.686277389526367
+      ],
+      "maximum_plane_distance_mm": 0.5633668042719364,
+      "normal_dot": 0.9999387934803963
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.459156036376953,
+        -6.478461265563965,
+        6.687272071838379
+      ],
+      "maximum_plane_distance_mm": 0.6354739889502525,
+      "normal_dot": 0.9999194741249084
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -12.830039978027344,
+        -6.826383590698242,
+        6.730365753173828
+      ],
+      "maximum_plane_distance_mm": 0.684306607581675,
+      "normal_dot": 0.9999010637402534
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.020857810974121,
+        -6.702758312225342,
+        6.6765336990356445
+      ],
+      "maximum_plane_distance_mm": 0.7957611232995987,
+      "normal_dot": 0.9998447746038437
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.534152030944824,
+        -6.45239782333374,
+        6.722986221313477
+      ],
+      "maximum_plane_distance_mm": 0.8571837097406387,
+      "normal_dot": 0.9999267235398293
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.052438735961914,
+        -6.684427261352539,
+        6.672938823699951
+      ],
+      "maximum_plane_distance_mm": 0.8936440572142601,
+      "normal_dot": 0.9998109936714172
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.061872482299805,
+        -6.677669048309326,
+        6.668469429016113
+      ],
+      "maximum_plane_distance_mm": 0.9215343743562698,
+      "normal_dot": 0.9997932612895966
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.448661804199219,
+        -6.479734420776367,
+        6.67576265335083
+      ],
+      "maximum_plane_distance_mm": 0.9448255877941847,
+      "normal_dot": 0.9999201223254204
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.395137786865234,
+        -6.503513336181641,
+        6.666406154632568
+      ],
+      "maximum_plane_distance_mm": 0.983948353677988,
+      "normal_dot": 0.9998156130313873
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.097395896911621,
+        -6.656003952026367,
+        6.661202430725098
+      ],
+      "maximum_plane_distance_mm": 0.9883724851533771,
+      "normal_dot": 0.9997294545173645
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.480413436889648,
+        -6.468976974487305,
+        6.691041946411133
+      ],
+      "maximum_plane_distance_mm": 0.9891446679830551,
+      "normal_dot": 0.9998517483472824
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.174513816833496,
+        -6.611685752868652,
+        6.651691436767578
+      ],
+      "maximum_plane_distance_mm": 1.0940423235297203,
+      "normal_dot": 0.9996480792760849
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.25091552734375,
+        -6.5708770751953125,
+        6.648921012878418
+      ],
+      "maximum_plane_distance_mm": 1.1141886934638023,
+      "normal_dot": 0.9996384978294373
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.28139877319336,
+        -6.556703567504883,
+        6.6531081199646
+      ],
+      "maximum_plane_distance_mm": 1.1141886934638023,
+      "normal_dot": 0.9997123777866364
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.12917423248291,
+        -6.638613700866699,
+        6.659847736358643
+      ],
+      "maximum_plane_distance_mm": 1.1351732537150383,
+      "normal_dot": 0.9996712952852249
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.325063705444336,
+        -6.534543037414551,
+        6.653674125671387
+      ],
+      "maximum_plane_distance_mm": 1.1384692043066025,
+      "normal_dot": 0.9997037202119827
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -12.775114059448242,
+        -6.866826057434082,
+        6.759078025817871
+      ],
+      "maximum_plane_distance_mm": 1.1408133432269096,
+      "normal_dot": 0.9996448010206223
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.138875961303711,
+        -6.632052898406982,
+        6.656090259552002
+      ],
+      "maximum_plane_distance_mm": 1.1756536550819874,
+      "normal_dot": 0.9996406510472298
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.418025970458984,
+        -6.492188930511475,
+        6.667148590087891
+      ],
+      "maximum_plane_distance_mm": 1.179434359073639,
+      "normal_dot": 0.9997376948595047
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.430484771728516,
+        -6.489476203918457,
+        6.677190780639648
+      ],
+      "maximum_plane_distance_mm": 1.179434359073639,
+      "normal_dot": 0.9998750984668732
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -12.743986129760742,
+        -6.890486717224121,
+        6.777937889099121
+      ],
+      "maximum_plane_distance_mm": 1.184362219646573,
+      "normal_dot": 0.9996161907911301
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.205957412719727,
+        -6.5956950187683105,
+        6.652937889099121
+      ],
+      "maximum_plane_distance_mm": 1.2010345089947805,
+      "normal_dot": 0.9996260032057762
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.291206359863281,
+        -6.550940990447998,
+        6.6511735916137695
+      ],
+      "maximum_plane_distance_mm": 1.230417750775814,
+      "normal_dot": 0.9996562674641609
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.215789794921875,
+        -6.589471340179443,
+        6.650023937225342
+      ],
+      "maximum_plane_distance_mm": 1.2612413411261514,
+      "normal_dot": 0.9995826929807663
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.363412857055664,
+        -6.517359733581543,
+        6.660129547119141
+      ],
+      "maximum_plane_distance_mm": 1.272141933441162,
+      "normal_dot": 0.999791294336319
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -12.805458068847656,
+        -6.845407009124756,
+        6.7455573081970215
+      ],
+      "maximum_plane_distance_mm": 1.2805145233869553,
+      "normal_dot": 0.9997934624552727
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.381855010986328,
+        -6.510139465332031,
+        6.666079521179199
+      ],
+      "maximum_plane_distance_mm": 1.2970217503607273,
+      "normal_dot": 0.9997880533337593
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.515199661254883,
+        -6.456487655639648,
+        6.70631217956543
+      ],
+      "maximum_plane_distance_mm": 1.3232354685897008,
+      "normal_dot": 0.9998971372842789
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -13.557380676269531,
+        -6.445965766906738,
+        6.738910675048828
+      ],
+      "maximum_plane_distance_mm": 1.7463741824030876,
+      "normal_dot": 0.9993893653154373
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -14.819931030273438,
+        -5.7296142578125,
+        7.081270217895508
+      ],
+      "maximum_plane_distance_mm": 1.751977950334549,
+      "normal_dot": 0.9995123445987701
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Inlay",
+        "Left_LowerFiligree_Champagne"
+      ],
+      "point": [
+        -14.806046485900879,
+        -5.742855548858643,
+        7.092395782470703
+      ],
+      "maximum_plane_distance_mm": 1.8076859414577484,
+      "normal_dot": 0.9997813850641251
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -12.709956169128418,
+        -6.918885707855225,
+        6.805999755859375
+      ],
+      "maximum_plane_distance_mm": 1.836676150560379,
+      "normal_dot": 0.9991356581449509
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Inlay"
+      ],
+      "point": [
+        -12.730117797851562,
+        -6.8992791175842285,
+        6.781725883483887
+      ],
+      "maximum_plane_distance_mm": 1.9124913960695267,
+      "normal_dot": 0.9992795288562775
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Antique"
+      ],
+      "point": [
+        -13.599296569824219,
+        -6.3637309074401855,
+        8.26275634765625
+      ],
+      "maximum_plane_distance_mm": 2.1503427997231483,
+      "normal_dot": 0.9998053461313248
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Champagne",
+        "Left_LowerFiligree_Antique"
+      ],
+      "point": [
+        -13.608022689819336,
+        -6.354251861572266,
+        8.24853229522705
+      ],
+      "maximum_plane_distance_mm": 2.387632615864277,
+      "normal_dot": 0.9998119473457336
+    },
+    {
+      "where": [
+        "Left_Lower_Aurora",
+        "Left_Lower_Aurora"
+      ],
+      "point": [
+        -11.642606735229492,
+        -7.302116870880127,
+        6.530535697937012
+      ],
+      "maximum_plane_distance_mm": 2.6298370212316513,
+      "normal_dot": 0.999106865376234
+    },
+    {
+      "where": [
+        "Left_LowerFiligree_Inlay",
+        "Left_LowerFiligree_Champagne"
+      ],
+      "point": [
+        -14.749189376831055,
+        -5.784425258636475,
+        7.154158592224121
+      ],
+      "maximum_plane_distance_mm": 7.983211427927017,
+      "normal_dot": 0.9991360604763031
+    }
+  ],
+  "Right_Upper": [
+    {
+      "where": [
+        "Right_Upper_Aurora",
+        "Right_Upper_Aurora"
+      ],
+      "point": [
+        8.825236320495605,
+        -6.2494659423828125,
+        6.1815996170043945
+      ],
+      "maximum_plane_distance_mm": 0.24248266709037125,
+      "normal_dot": 0.9999957233667374
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Inlay"
+      ],
+      "point": [
+        11.897603988647461,
+        -5.8011393547058105,
+        10.721026420593262
+      ],
+      "maximum_plane_distance_mm": 1.2699887156486511,
+      "normal_dot": 0.9999964982271194
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Inlay",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        11.918083190917969,
+        -5.789834976196289,
+        10.766237258911133
+      ],
+      "maximum_plane_distance_mm": 1.2908964417874813,
+      "normal_dot": 0.9999959785491228
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Inlay",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        11.807108879089355,
+        -6.0539350509643555,
+        10.413928985595703
+      ],
+      "maximum_plane_distance_mm": 1.5997015871107578,
+      "normal_dot": 0.9999948889017105
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Inlay"
+      ],
+      "point": [
+        10.785516738891602,
+        -7.534812927246094,
+        7.942217826843262
+      ],
+      "maximum_plane_distance_mm": 1.6241834964603186,
+      "normal_dot": 0.9999703466892242
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Inlay"
+      ],
+      "point": [
+        10.762409210205078,
+        -7.535490036010742,
+        7.9172515869140625
+      ],
+      "maximum_plane_distance_mm": 1.701506320387125,
+      "normal_dot": 0.9999615736305714
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        9.30101490020752,
+        -6.8358564376831055,
+        6.89792537689209
+      ],
+      "maximum_plane_distance_mm": 1.7457521753385663,
+      "normal_dot": 0.9999490864574909
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        11.881080627441406,
+        -6.255344390869141,
+        10.196231842041016
+      ],
+      "maximum_plane_distance_mm": 1.7472505569458008,
+      "normal_dot": 0.9999829763546586
+    },
+    {
+      "where": [
+        "Right_Upper_Aurora",
+        "Right_Upper_Aurora"
+      ],
+      "point": [
+        8.727903366088867,
+        -6.182111740112305,
+        5.902924060821533
+      ],
+      "maximum_plane_distance_mm": 1.7634656687732786,
+      "normal_dot": 0.999932587146759
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Inlay",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        9.93273639678955,
+        -7.458707332611084,
+        7.299275875091553
+      ],
+      "maximum_plane_distance_mm": 1.8227370455861092,
+      "normal_dot": 0.999918500892818
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Inlay"
+      ],
+      "point": [
+        11.174962997436523,
+        -7.275222301483154,
+        8.471355438232422
+      ],
+      "maximum_plane_distance_mm": 1.943943090736866,
+      "normal_dot": 0.999951689504087
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Antique",
+        "Right_UpperFiligree_Antique"
+      ],
+      "point": [
+        14.894750595092773,
+        -4.76127290725708,
+        12.25822639465332
+      ],
+      "maximum_plane_distance_mm": 1.95380300283432,
+      "normal_dot": 0.9999018907546997
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Antique",
+        "Right_UpperFiligree_Antique"
+      ],
+      "point": [
+        14.894750595092773,
+        -4.8822526931762695,
+        12.25822639465332
+      ],
+      "maximum_plane_distance_mm": 1.9539296627044678,
+      "normal_dot": 0.9999018311500549
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Inlay",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        12.343913078308105,
+        -5.636042594909668,
+        11.152458190917969
+      ],
+      "maximum_plane_distance_mm": 1.9550698343664408,
+      "normal_dot": 0.9999902136623859
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Inlay"
+      ],
+      "point": [
+        9.920443534851074,
+        -7.459048271179199,
+        7.301839351654053
+      ],
+      "maximum_plane_distance_mm": 1.9609089940786362,
+      "normal_dot": 0.9999404883710667
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Inlay",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        11.6580228805542,
+        -6.545018196105957,
+        9.731522560119629
+      ],
+      "maximum_plane_distance_mm": 1.9610915333032608,
+      "normal_dot": 0.999976706225425
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Antique",
+        "Right_UpperFiligree_Antique"
+      ],
+      "point": [
+        14.91585922241211,
+        -4.8689117431640625,
+        12.269657135009766
+      ],
+      "maximum_plane_distance_mm": 1.9984468817710876,
+      "normal_dot": 0.9998989775776863
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Antique",
+        "Right_UpperFiligree_Antique"
+      ],
+      "point": [
+        14.915860176086426,
+        -4.747931480407715,
+        12.269657135009766
+      ],
+      "maximum_plane_distance_mm": 2.002932131290436,
+      "normal_dot": 0.9998987019062042
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        11.306699752807617,
+        -7.0536208152771,
+        8.87379264831543
+      ],
+      "maximum_plane_distance_mm": 2.0895260386168957,
+      "normal_dot": 0.9999590218531011
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Inlay",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        11.4859037399292,
+        -6.806086540222168,
+        9.304922103881836
+      ],
+      "maximum_plane_distance_mm": 2.0939670503139496,
+      "normal_dot": 0.9999691398115829
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Inlay"
+      ],
+      "point": [
+        10.998462677001953,
+        -7.497671127319336,
+        8.070879936218262
+      ],
+      "maximum_plane_distance_mm": 2.136129420250654,
+      "normal_dot": 0.999916223809123
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Inlay",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        9.134987831115723,
+        -6.607524871826172,
+        6.725419521331787
+      ],
+      "maximum_plane_distance_mm": 2.4150000826921314,
+      "normal_dot": 0.9999373583123088
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        10.806475639343262,
+        -7.711745262145996,
+        7.659419059753418
+      ],
+      "maximum_plane_distance_mm": 2.822481095790863,
+      "normal_dot": 0.9998940490186214
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Antique"
+      ],
+      "point": [
+        13.612725257873535,
+        -4.800221920013428,
+        12.470216751098633
+      ],
+      "maximum_plane_distance_mm": 3.125147894024849,
+      "normal_dot": 0.9998034872114658
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Antique"
+      ],
+      "point": [
+        18.835594177246094,
+        -1.4147379398345947,
+        15.776994705200195
+      ],
+      "maximum_plane_distance_mm": 3.464020788669586,
+      "normal_dot": 0.9999706745147705
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        10.059904098510742,
+        -7.694421768188477,
+        7.197273254394531
+      ],
+      "maximum_plane_distance_mm": 5.110936297569424,
+      "normal_dot": 0.9994452049722895
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Inlay"
+      ],
+      "point": [
+        11.558530807495117,
+        -5.913875102996826,
+        10.379847526550293
+      ],
+      "maximum_plane_distance_mm": 5.155928432941437,
+      "normal_dot": 0.9999496322125196
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        9.38351058959961,
+        -6.885688304901123,
+        7.012657642364502
+      ],
+      "maximum_plane_distance_mm": 5.331734195351601,
+      "normal_dot": 0.9997919034212828
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        10.32945442199707,
+        -7.743739604949951,
+        7.389632225036621
+      ],
+      "maximum_plane_distance_mm": 5.480116233229637,
+      "normal_dot": 0.9995605093427002
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Inlay"
+      ],
+      "point": [
+        9.65169906616211,
+        -7.171720027923584,
+        7.201067924499512
+      ],
+      "maximum_plane_distance_mm": 5.600794218480587,
+      "normal_dot": 0.9997133216820657
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Inlay"
+      ],
+      "point": [
+        11.410909652709961,
+        -6.176930904388428,
+        10.009805679321289
+      ],
+      "maximum_plane_distance_mm": 5.636861547827721,
+      "normal_dot": 0.9999354584142566
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Antique",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        14.613128662109375,
+        -4.945000648498535,
+        12.0836181640625
+      ],
+      "maximum_plane_distance_mm": 5.740329623222351,
+      "normal_dot": 0.999785490334034
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Inlay",
+        "Right_Upper_Aurora"
+      ],
+      "point": [
+        15.508749961853027,
+        -1.942747712135315,
+        7.976930618286133
+      ],
+      "maximum_plane_distance_mm": 6.444988772273064,
+      "normal_dot": 0.9990869592875242
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Inlay",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        10.686548233032227,
+        -7.3512349128723145,
+        8.150965690612793
+      ],
+      "maximum_plane_distance_mm": 6.485749036073685,
+      "normal_dot": 0.9997639581561089
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Inlay",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        10.694066047668457,
+        -7.348837375640869,
+        8.140599250793457
+      ],
+      "maximum_plane_distance_mm": 6.568210199475288,
+      "normal_dot": 0.9997636303305626
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Inlay"
+      ],
+      "point": [
+        10.203069686889648,
+        -7.335457801818848,
+        7.75006628036499
+      ],
+      "maximum_plane_distance_mm": 7.693326100707054,
+      "normal_dot": 0.9996895350050181
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Inlay",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        9.571131706237793,
+        -7.127984523773193,
+        7.100675582885742
+      ],
+      "maximum_plane_distance_mm": 8.333869278430939,
+      "normal_dot": 0.9992751209065318
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Antique",
+        "Right_UpperFiligree_Inlay"
+      ],
+      "point": [
+        10.551485061645508,
+        -7.143838405609131,
+        8.509510040283203
+      ],
+      "maximum_plane_distance_mm": 8.663836866617203,
+      "normal_dot": 0.9990692287683487
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Antique",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        19.085838317871094,
+        -1.2228947877883911,
+        15.872320175170898
+      ],
+      "maximum_plane_distance_mm": 10.304417461156845,
+      "normal_dot": 0.9997983574867249
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        9.584493637084961,
+        -6.980481147766113,
+        7.249009132385254
+      ],
+      "maximum_plane_distance_mm": 10.915953665971756,
+      "normal_dot": 0.9994109612889588
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Inlay"
+      ],
+      "point": [
+        10.280341148376465,
+        -7.540641784667969,
+        7.597482204437256
+      ],
+      "maximum_plane_distance_mm": 11.230054311454296,
+      "normal_dot": 0.9990529459901154
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Inlay",
+        "Right_UpperFiligree_Champagne"
+      ],
+      "point": [
+        12.36658000946045,
+        -5.624516010284424,
+        11.188709259033203
+      ],
+      "maximum_plane_distance_mm": 11.332996189594269,
+      "normal_dot": 0.9997465200722218
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Inlay"
+      ],
+      "point": [
+        11.185482025146484,
+        -6.668434143066406,
+        9.309480667114258
+      ],
+      "maximum_plane_distance_mm": 17.35500805079937,
+      "normal_dot": 0.9993396290810779
+    },
+    {
+      "where": [
+        "Right_UpperFiligree_Champagne",
+        "Right_UpperFiligree_Inlay"
+      ],
+      "point": [
+        11.04153823852539,
+        -6.906418800354004,
+        8.93301010131836
+      ],
+      "maximum_plane_distance_mm": 17.94790243729949,
+      "normal_dot": 0.9991508491511922
+    }
+  ],
+  "Right_Lower": [
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.515071868896484,
+        -6.4598846435546875,
+        6.716076850891113
+      ],
+      "maximum_plane_distance_mm": 0.38019660860300064,
+      "normal_dot": 0.9999685436487198
+    },
+    {
+      "where": [
+        "Right_Lower_Aurora",
+        "Right_Lower_Aurora"
+      ],
+      "point": [
+        11.649409294128418,
+        -7.326962947845459,
+        6.529074668884277
+      ],
+      "maximum_plane_distance_mm": 0.4729512147605419,
+      "normal_dot": 0.9999835714697838
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.504236221313477,
+        -6.464233875274658,
+        6.712334632873535
+      ],
+      "maximum_plane_distance_mm": 0.48595332191325724,
+      "normal_dot": 0.9999795034527779
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        12.977041244506836,
+        -6.73199987411499,
+        6.691370010375977
+      ],
+      "maximum_plane_distance_mm": 0.5511189810931683,
+      "normal_dot": 0.9999455362558365
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        12.986037254333496,
+        -6.725196838378906,
+        6.686277389526367
+      ],
+      "maximum_plane_distance_mm": 0.5633672699332237,
+      "normal_dot": 0.9999387711286545
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.459156036376953,
+        -6.478461742401123,
+        6.687272071838379
+      ],
+      "maximum_plane_distance_mm": 0.6354744546115398,
+      "normal_dot": 0.9999193623661995
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        12.830039978027344,
+        -6.826383590698242,
+        6.730365753173828
+      ],
+      "maximum_plane_distance_mm": 0.6843064911663532,
+      "normal_dot": 0.9999010488390923
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.020857810974121,
+        -6.702758312225342,
+        6.676532745361328
+      ],
+      "maximum_plane_distance_mm": 0.7957611232995987,
+      "normal_dot": 0.9998447969555855
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.534152030944824,
+        -6.452398300170898,
+        6.722986221313477
+      ],
+      "maximum_plane_distance_mm": 0.8571837097406387,
+      "normal_dot": 0.9999267235398293
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.052438735961914,
+        -6.684427261352539,
+        6.672938346862793
+      ],
+      "maximum_plane_distance_mm": 0.8936440572142601,
+      "normal_dot": 0.9998109266161919
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.061872482299805,
+        -6.677669525146484,
+        6.6684699058532715
+      ],
+      "maximum_plane_distance_mm": 0.9215408936142921,
+      "normal_dot": 0.9997932389378548
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.44693660736084,
+        -6.483985424041748,
+        6.685240268707275
+      ],
+      "maximum_plane_distance_mm": 0.944814644753933,
+      "normal_dot": 0.999919943511486
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.395137786865234,
+        -6.503513336181641,
+        6.666406631469727
+      ],
+      "maximum_plane_distance_mm": 0.98394975066185,
+      "normal_dot": 0.9998156726360321
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.097395896911621,
+        -6.656003475189209,
+        6.661202430725098
+      ],
+      "maximum_plane_distance_mm": 0.9883715538308024,
+      "normal_dot": 0.9997294470667839
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.480413436889648,
+        -6.4689764976501465,
+        6.691041946411133
+      ],
+      "maximum_plane_distance_mm": 0.9891418740153313,
+      "normal_dot": 0.9998517706990242
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.174513816833496,
+        -6.611685752868652,
+        6.651691436767578
+      ],
+      "maximum_plane_distance_mm": 1.0940437205135822,
+      "normal_dot": 0.9996480867266655
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.25091552734375,
+        -6.5708770751953125,
+        6.648920059204102
+      ],
+      "maximum_plane_distance_mm": 1.1141886934638023,
+      "normal_dot": 0.9996385499835014
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.28139877319336,
+        -6.556703567504883,
+        6.653107643127441
+      ],
+      "maximum_plane_distance_mm": 1.1141886934638023,
+      "normal_dot": 0.999712310731411
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.12917423248291,
+        -6.638613700866699,
+        6.659847736358643
+      ],
+      "maximum_plane_distance_mm": 1.135171391069889,
+      "normal_dot": 0.9996712654829025
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.325063705444336,
+        -6.534543037414551,
+        6.653674602508545
+      ],
+      "maximum_plane_distance_mm": 1.1384692043066025,
+      "normal_dot": 0.9997036978602409
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        12.775114059448242,
+        -6.866826057434082,
+        6.759078025817871
+      ],
+      "maximum_plane_distance_mm": 1.140808453783393,
+      "normal_dot": 0.999644860625267
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.138876914978027,
+        -6.632052898406982,
+        6.656090259552002
+      ],
+      "maximum_plane_distance_mm": 1.175654586404562,
+      "normal_dot": 0.999640703201294
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.418025970458984,
+        -6.492188930511475,
+        6.667148590087891
+      ],
+      "maximum_plane_distance_mm": 1.1794399470090866,
+      "normal_dot": 0.9997376278042793
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.430484771728516,
+        -6.489476203918457,
+        6.677190780639648
+      ],
+      "maximum_plane_distance_mm": 1.1794399470090866,
+      "normal_dot": 0.9998750612139702
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        12.743986129760742,
+        -6.890486717224121,
+        6.777937889099121
+      ],
+      "maximum_plane_distance_mm": 1.184362219646573,
+      "normal_dot": 0.9996161907911301
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.205957412719727,
+        -6.5956950187683105,
+        6.652937889099121
+      ],
+      "maximum_plane_distance_mm": 1.2010363716399297,
+      "normal_dot": 0.9996260106563568
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.291206359863281,
+        -6.550940990447998,
+        6.6511735916137695
+      ],
+      "maximum_plane_distance_mm": 1.2304242700338364,
+      "normal_dot": 0.9996562525629997
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.215789794921875,
+        -6.589471340179443,
+        6.650023937225342
+      ],
+      "maximum_plane_distance_mm": 1.2612441350938752,
+      "normal_dot": 0.9995826706290245
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.363412857055664,
+        -6.517359733581543,
+        6.660129547119141
+      ],
+      "maximum_plane_distance_mm": 1.2721475213766098,
+      "normal_dot": 0.9997912645339966
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        12.805459976196289,
+        -6.845407009124756,
+        6.7455573081970215
+      ],
+      "maximum_plane_distance_mm": 1.280512660741806,
+      "normal_dot": 0.9997934475541115
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.381855010986328,
+        -6.510139465332031,
+        6.666079998016357
+      ],
+      "maximum_plane_distance_mm": 1.2970180250704288,
+      "normal_dot": 0.9997881427407265
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.515199661254883,
+        -6.456487655639648,
+        6.70631217956543
+      ],
+      "maximum_plane_distance_mm": 1.3232354685897008,
+      "normal_dot": 0.9998971074819565
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        13.55221176147461,
+        -6.451144218444824,
+        6.746485710144043
+      ],
+      "maximum_plane_distance_mm": 1.7463723197579384,
+      "normal_dot": 0.9993892833590508
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        14.819931030273438,
+        -5.7296142578125,
+        7.081270217895508
+      ],
+      "maximum_plane_distance_mm": 1.7519965767860413,
+      "normal_dot": 0.9995123147964478
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Inlay",
+        "Right_LowerFiligree_Champagne"
+      ],
+      "point": [
+        14.806046485900879,
+        -5.742856025695801,
+        7.092395782470703
+      ],
+      "maximum_plane_distance_mm": 1.8076859414577484,
+      "normal_dot": 0.9997813850641251
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        12.709956169128418,
+        -6.918885707855225,
+        6.805999755859375
+      ],
+      "maximum_plane_distance_mm": 1.836677547544241,
+      "normal_dot": 0.9991357252001762
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Inlay"
+      ],
+      "point": [
+        12.730117797851562,
+        -6.8992791175842285,
+        6.781725883483887
+      ],
+      "maximum_plane_distance_mm": 1.9124913960695267,
+      "normal_dot": 0.9992795288562775
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Antique"
+      ],
+      "point": [
+        13.599296569824219,
+        -6.3637309074401855,
+        8.262758255004883
+      ],
+      "maximum_plane_distance_mm": 2.1503446623682976,
+      "normal_dot": 0.9998052939772606
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Champagne",
+        "Right_LowerFiligree_Antique"
+      ],
+      "point": [
+        13.608022689819336,
+        -6.354251861572266,
+        8.24853229522705
+      ],
+      "maximum_plane_distance_mm": 2.38763727247715,
+      "normal_dot": 0.9998119473457336
+    },
+    {
+      "where": [
+        "Right_Lower_Aurora",
+        "Right_Lower_Aurora"
+      ],
+      "point": [
+        11.642606735229492,
+        -7.302116870880127,
+        6.530535697937012
+      ],
+      "maximum_plane_distance_mm": 2.629836555570364,
+      "normal_dot": 0.9991069249808788
+    },
+    {
+      "where": [
+        "Right_LowerFiligree_Inlay",
+        "Right_LowerFiligree_Champagne"
+      ],
+      "point": [
+        14.749189376831055,
+        -5.784425735473633,
+        7.154158592224121
+      ],
+      "maximum_plane_distance_mm": 7.983211427927017,
+      "normal_dot": 0.9991360753774643
+    }
+  ],
+  "Viola": [
+    {
+      "where": [
+        "Viola3_Viola",
+        "Viola3_Viola"
+      ],
+      "point": [
+        -4.059630393981934,
+        -13.91399097442627,
+        0.6372182369232178
+      ],
+      "maximum_plane_distance_mm": 0.6826766766607761,
+      "normal_dot": 0.9993932247161865
+    },
+    {
+      "where": [
+        "Viola3_Viola",
+        "Viola3_Viola"
+      ],
+      "point": [
+        -4.056273937225342,
+        -13.911897659301758,
+        0.6415087580680847
+      ],
+      "maximum_plane_distance_mm": 0.6857225671410561,
+      "normal_dot": 0.9993837028741837
+    },
+    {
+      "where": [
+        "Viola3_Viola",
+        "Viola3_Viola"
+      ],
+      "point": [
+        -4.059273719787598,
+        -13.91313362121582,
+        0.6379870772361755
+      ],
+      "maximum_plane_distance_mm": 0.6857225671410561,
+      "normal_dot": 0.9993836879730225
+    },
+    {
+      "where": [
+        "Viola0_Viola",
+        "Viola0_Viola"
+      ],
+      "point": [
+        -4.302031517028809,
+        -13.929357528686523,
+        0.6553527116775513
+      ],
+      "maximum_plane_distance_mm": 0.6965305656194687,
+      "normal_dot": 0.9990256316959858
+    },
+    {
+      "where": [
+        "Viola0_Viola",
+        "Viola0_Viola"
+      ],
+      "point": [
+        -4.3046112060546875,
+        -13.928659439086914,
+        0.6516251564025879
+      ],
+      "maximum_plane_distance_mm": 0.6965305656194687,
+      "normal_dot": 0.9990256722085178
+    },
+    {
+      "where": [
+        "Viola3_Viola",
+        "Viola3_Viola"
+      ],
+      "point": [
+        -4.05941915512085,
+        -13.91061782836914,
+        0.6398138999938965
+      ],
+      "maximum_plane_distance_mm": 0.7508527487516403,
+      "normal_dot": 0.9992206394672394
+    },
+    {
+      "where": [
+        "Viola3_Viola",
+        "Viola3_Viola"
+      ],
+      "point": [
+        -4.057271957397461,
+        -13.910980224609375,
+        0.6415321826934814
+      ],
+      "maximum_plane_distance_mm": 0.751191982999444,
+      "normal_dot": 0.9992197453975677
+    },
+    {
+      "where": [
+        "Viola3_Viola",
+        "Viola3_Viola"
+      ],
+      "point": [
+        -4.071608543395996,
+        -13.915497779846191,
+        0.6492050886154175
+      ],
+      "maximum_plane_distance_mm": 1.113418024033308,
+      "normal_dot": 0.9990217685699463
+    },
+    {
+      "where": [
+        "Viola3_Viola",
+        "Viola3_Viola"
+      ],
+      "point": [
+        -4.07153844833374,
+        -13.914377212524414,
+        0.649766206741333
+      ],
+      "maximum_plane_distance_mm": 1.113418024033308,
+      "normal_dot": 0.9990215003490448
+    },
+    {
+      "where": [
+        "Viola3_Viola",
+        "Viola3_Viola"
+      ],
+      "point": [
+        -4.07139778137207,
+        -13.918869972229004,
+        0.6466095447540283
+      ],
+      "maximum_plane_distance_mm": 1.1299620382487774,
+      "normal_dot": 0.9990177005529404
+    }
+  ]
+}

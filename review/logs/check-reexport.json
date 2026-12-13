@@ -1,0 +1,9 @@
+{
+ "meshes": true,
+ "transforms": true,
+ "images": true,
+ "animations": true,
+ "materials": true,
+ "Pavilion.glb": true,
+ "Garden.json": true
+}

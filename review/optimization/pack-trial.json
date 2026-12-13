@@ -1,0 +1,51 @@
+[
+  {
+    "kind": "original",
+    "level": 4,
+    "bytes": 20357859,
+    "packMs": 504,
+    "unpackMs": 103
+  },
+  {
+    "kind": "original",
+    "level": 9,
+    "bytes": 20204997,
+    "packMs": 614,
+    "unpackMs": 103
+  },
+  {
+    "kind": "plane",
+    "level": 4,
+    "bytes": 17466480,
+    "packMs": 528,
+    "unpackMs": 187
+  },
+  {
+    "kind": "xor",
+    "level": 4,
+    "bytes": 15443957,
+    "packMs": 484,
+    "unpackMs": 241
+  },
+  {
+    "kind": "delta",
+    "level": 4,
+    "bytes": 14112068,
+    "packMs": 483,
+    "unpackMs": 178
+  },
+  {
+    "kind": "delta",
+    "level": 6,
+    "bytes": 13761191,
+    "packMs": 656,
+    "unpackMs": 164
+  },
+  {
+    "kind": "delta",
+    "level": 9,
+    "bytes": 13702539,
+    "packMs": 1944,
+    "unpackMs": 158
+  }
+]

@@ -1,0 +1,175 @@
+{
+ "ok": true,
+ "pass": false,
+ "errors": [
+  "z-fighting: Left_UpperFiligree_Champagne<->Left_UpperFiligree_Inlay (27 overlapping coplanar tri pairs)",
+  "z-fighting: Left_UpperFiligree_Champagne (15 overlapping coplanar tri pairs)",
+  "z-fighting: Left_UpperFiligree_Antique<->Left_UpperFiligree_Champagne (2 overlapping coplanar tri pairs)",
+  "z-fighting: Left_Upper_Aurora (2 overlapping coplanar tri pairs)",
+  "z-fighting: Left_UpperFiligree_Antique (2 overlapping coplanar tri pairs)",
+  "z-fighting: Left_Upper_Aurora<->Left_UpperFiligree_Inlay (2 overlapping coplanar tri pairs)"
+ ],
+ "warnings": [
+  "Left_Upper_Aurora: ~100.0% UV overlap (ok only if mirrored/stacked on purpose; bakes break)",
+  "Left_UpperFiligree_Antique: ~100.0% UV overlap (ok only if mirrored/stacked on purpose; bakes break)",
+  "Left_UpperFiligree_Champagne: ~100.0% UV overlap (ok only if mirrored/stacked on purpose; bakes break)",
+  "Left_UpperFiligree_Inlay: ~100.0% UV overlap (ok only if mirrored/stacked on purpose; bakes break)",
+  "hidden back-to-back faces: Left_Upper_Aurora (14 pairs) - delete to save tris",
+  "hidden back-to-back faces: Left_Upper_Aurora<->Left_UpperFiligree_Inlay (11 pairs) - delete to save tris",
+  "hidden back-to-back faces: Left_Upper_Aurora<->Left_UpperFiligree_Champagne (3 pairs) - delete to save tris",
+  "asset lowest point z=5.4428 (not resting on ground plane z=0)"
+ ],
+ "ground_z": 5.4428,
+ "zfighting": [
+  {
+   "where": "Left_UpperFiligree_Champagne<->Left_UpperFiligree_Inlay",
+   "tri_pairs": 27
+  },
+  {
+   "where": "Left_UpperFiligree_Champagne",
+   "tri_pairs": 15
+  },
+  {
+   "where": "Left_UpperFiligree_Antique<->Left_UpperFiligree_Champagne",
+   "tri_pairs": 2
+  },
+  {
+   "where": "Left_Upper_Aurora",
+   "tri_pairs": 2
+  },
+  {
+   "where": "Left_UpperFiligree_Antique",
+   "tri_pairs": 2
+  },
+  {
+   "where": "Left_Upper_Aurora<->Left_UpperFiligree_Inlay",
+   "tri_pairs": 2
+  }
+ ],
+ "floating": [],
+ "back_to_back": [
+  {
+   "where": "Left_Upper_Aurora",
+   "tri_pairs": 14
+  },
+  {
+   "where": "Left_Upper_Aurora<->Left_UpperFiligree_Inlay",
+   "tri_pairs": 11
+  },
+  {
+   "where": "Left_Upper_Aurora<->Left_UpperFiligree_Champagne",
+   "tri_pairs": 3
+  }
+ ],
+ "enclosed": [],
+ "objects": {
+  "Left_Upper_Aurora": {
+   "verts": 8400,
+   "faces": 8280,
+   "tris": 16560,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 60,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1,
+   "uv_maps": 1,
+   "uv_oob_pct": 21.59,
+   "uv_zero_area_faces": 0,
+   "uv_overlap_pct": 100.0,
+   "uv_coverage_pct": 93.8
+  },
+  "Left_UpperFiligree_Antique": {
+   "verts": 4392,
+   "faces": 4198,
+   "tris": 8536,
+   "ngons": 124,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 62,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1,
+   "uv_maps": 1,
+   "uv_oob_pct": 99.86,
+   "uv_zero_area_faces": 0,
+   "uv_overlap_pct": 100.0,
+   "uv_coverage_pct": 1.4
+  },
+  "Left_UpperFiligree_Champagne": {
+   "verts": 13743,
+   "faces": 13409,
+   "tris": 27138,
+   "ngons": 174,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 99,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1,
+   "uv_maps": 1,
+   "uv_oob_pct": 99.43,
+   "uv_zero_area_faces": 0,
+   "uv_overlap_pct": 100.0,
+   "uv_coverage_pct": 0.6
+  },
+  "Left_UpperFiligree_Inlay": {
+   "verts": 13332,
+   "faces": 12652,
+   "tris": 25600,
+   "ngons": 116,
+   "boundary_edges": 672,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 146,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1,
+   "uv_maps": 1,
+   "uv_oob_pct": 99.88,
+   "uv_zero_area_faces": 0,
+   "uv_overlap_pct": 100.0,
+   "uv_coverage_pct": 0.1
+  }
+ }
+}

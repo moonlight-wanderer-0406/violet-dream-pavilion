@@ -1,0 +1,43 @@
+00:03.625  blend            | Read blend: "C:\Users\尹思源\real-time running 3D scene\scenes\violet-dream-pavilion\blender\Iris.blend"
+Reopened 16 2 0
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll
+18:49:44 | INFO: Starting glTF 2.0 export
+18:49:44 | INFO: Extracting primitive: Left_Lower_Aurora
+18:49:44 | INFO: Primitives created: 1
+18:49:44 | INFO: Extracting primitive: Left_LowerFiligree_Antique
+18:49:44 | INFO: Primitives created: 1
+18:49:44 | INFO: Extracting primitive: Left_LowerFiligree_Champagne
+18:49:44 | INFO: Primitives created: 1
+18:49:44 | INFO: Extracting primitive: Left_LowerFiligree_Inlay
+18:49:44 | INFO: Primitives created: 1
+18:49:44 | INFO: Extracting primitive: Left_Upper_Aurora
+18:49:44 | INFO: Primitives created: 1
+18:49:44 | INFO: Extracting primitive: Left_UpperFiligree_Antique
+18:49:44 | INFO: Primitives created: 1
+18:49:44 | INFO: Extracting primitive: Left_UpperFiligree_Champagne
+18:49:44 | INFO: Primitives created: 1
+18:49:44 | INFO: Extracting primitive: Left_UpperFiligree_Inlay
+18:49:44 | INFO: Primitives created: 1
+18:49:44 | INFO: Extracting primitive: Right_Lower_Aurora
+18:49:44 | INFO: Primitives created: 1
+18:49:44 | INFO: Extracting primitive: Right_LowerFiligree_Antique
+18:49:44 | INFO: Primitives created: 1
+18:49:44 | INFO: Extracting primitive: Right_LowerFiligree_Champagne
+18:49:44 | INFO: Primitives created: 1
+18:49:44 | INFO: Extracting primitive: Right_LowerFiligree_Inlay
+18:49:44 | INFO: Primitives created: 1
+18:49:44 | INFO: Extracting primitive: Right_Upper_Aurora
+18:49:44 | INFO: Primitives created: 1
+18:49:44 | INFO: Extracting primitive: Right_UpperFiligree_Antique
+18:49:44 | INFO: Primitives created: 1
+18:49:44 | INFO: Extracting primitive: Right_UpperFiligree_Champagne
+18:49:44 | INFO: Primitives created: 1
+18:49:44 | INFO: Extracting primitive: Right_UpperFiligree_Inlay
+18:49:44 | INFO: Primitives created: 1
+18:49:44 | INFO: Finished glTF 2.0 export in 0.6245260238647461 s
+
+size 7949720 sha256 999a423a0ad5b9110972a5386474c335a23066702611dee8217d9d75bb7d413c {'meshes': 16, 'images': 1, 'materials': 4, 'animations': 0, 'nodes': 16}
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit

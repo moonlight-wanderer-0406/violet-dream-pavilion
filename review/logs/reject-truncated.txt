@@ -1,0 +1,13 @@
+file:///C:/Users/%E5%B0%B9%E6%80%9D%E6%BA%90/real-time%20running%203D%20scene/scenes/violet-dream-pavilion/build.mjs:10
+if(bytes.toString('utf8',0,4)!=='glTF'||bytes.readUInt32LE(8)!==bytes.length)throw Error('GLB truncated')
+                                                                                   ^
+
+Error: GLB truncated
+    at file:///C:/Users/%E5%B0%B9%E6%80%9D%E6%BA%90/real-time%20running%203D%20scene/scenes/violet-dream-pavilion/build.mjs:10:84
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.22.3
+1
+preserved: True

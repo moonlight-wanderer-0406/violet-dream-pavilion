@@ -1,0 +1,6 @@
+base.py:31: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+Info: No new files have been packed
+Info: Saved as "Pavilion.blend"
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit

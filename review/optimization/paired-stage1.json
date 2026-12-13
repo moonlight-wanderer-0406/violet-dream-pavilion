@@ -1,0 +1,246 @@
+{
+ "before": "105416f16a2cab4ec521e5e4c39ac1ae222ff35ed7e94fd6a21566e7032a5bf1",
+ "after": "06273765df40c93fa8b0794515bf39b66bc9e830673690ad5e30c02453feef18",
+ "comparisons": {
+  "0": {
+   "before": "cb3f45584709e818a003febbb0911599bddf58a40edf6afb3878ce0880e0f4e4",
+   "after": "cb3f45584709e818a003febbb0911599bddf58a40edf6afb3878ce0880e0f4e4",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 2755491
+  },
+  "1": {
+   "before": "5215ef265167240c5e7c38b0a9d67251d6156f5f0f061637bfc337c108c1ca05",
+   "after": "5215ef265167240c5e7c38b0a9d67251d6156f5f0f061637bfc337c108c1ca05",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 1952745
+  },
+  "2": {
+   "before": "6c17d87257a65ce63f862cb0adf9b5a4963b4163d4c89e347cee7bd36ee1d94b",
+   "after": "6c17d87257a65ce63f862cb0adf9b5a4963b4163d4c89e347cee7bd36ee1d94b",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 4480396
+  },
+  "3": {
+   "before": "63494871ca1a70b77ffd4b140f0cd029b635ac537c23732c6584b731d5e26571",
+   "after": "63494871ca1a70b77ffd4b140f0cd029b635ac537c23732c6584b731d5e26571",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 2390226
+  },
+  "4": {
+   "before": "9146e8f18287c7f874d35f636cb5fbe8a6267810114673f540150d679971a738",
+   "after": "9146e8f18287c7f874d35f636cb5fbe8a6267810114673f540150d679971a738",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 3372076
+  },
+  "5": {
+   "before": "80f801a3ee27d01868b61b92ea0f9d5f581a09aaff95e257477006c7a198de46",
+   "after": "80f801a3ee27d01868b61b92ea0f9d5f581a09aaff95e257477006c7a198de46",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 1921143
+  },
+  "6": {
+   "before": "8fa08cc6708d7f6e6ce15532dcfe2e51521247426450c9481764efaa6c121312",
+   "after": "8fa08cc6708d7f6e6ce15532dcfe2e51521247426450c9481764efaa6c121312",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 1977423
+  },
+  "7": {
+   "before": "54969948cb562239066f502f3855b46fe3ccb952923a5e2f9c31c6ede02044a9",
+   "after": "54969948cb562239066f502f3855b46fe3ccb952923a5e2f9c31c6ede02044a9",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 2132314
+  },
+  "8": {
+   "before": "0214482d45008f9b9ed26eac45026151ea490ad3b35d5d76fc4fbd18322482ec",
+   "after": "0214482d45008f9b9ed26eac45026151ea490ad3b35d5d76fc4fbd18322482ec",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 1993743
+  },
+  "9": {
+   "before": "cfb7146fc0c750582afc95c1ddc5e7c0cfc35dcbcda5b1f713a94f07590a8e31",
+   "after": "cfb7146fc0c750582afc95c1ddc5e7c0cfc35dcbcda5b1f713a94f07590a8e31",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 3418346
+  },
+  "10": {
+   "before": "74ed2446ab53283b5eec5cff3a8b9d9252ccd25e1fff224b92265490465c2e8b",
+   "after": "74ed2446ab53283b5eec5cff3a8b9d9252ccd25e1fff224b92265490465c2e8b",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 1064773
+  },
+  "11": {
+   "before": "52a2fb8feae133be8179d3e1abc1a8cb1ca336f6c62a5f3ab5e5902c3057d4e0",
+   "after": "52a2fb8feae133be8179d3e1abc1a8cb1ca336f6c62a5f3ab5e5902c3057d4e0",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 3353520
+  },
+  "12": {
+   "before": "9eebe7cc86c417a018320ef2c730c5cefc7cd6efc9374d8980a5ac53d9d93571",
+   "after": "9eebe7cc86c417a018320ef2c730c5cefc7cd6efc9374d8980a5ac53d9d93571",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 2591842
+  },
+  "13": {
+   "before": "5af579ae0b5c8780cc20d5f92d1012698f4d19dac26f363d5c3fa289ed96d482",
+   "after": "5af579ae0b5c8780cc20d5f92d1012698f4d19dac26f363d5c3fa289ed96d482",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 3287560
+  },
+  "fly0": {
+   "before": "025726e1d9f599b982294ba2eb64f564608348260056ee46ede0f58e122166aa",
+   "after": "025726e1d9f599b982294ba2eb64f564608348260056ee46ede0f58e122166aa",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 2595465
+  },
+  "fly1": {
+   "before": "ff060b37aff46ed540cad7fc57ed09196503f2e0681ece8ceca7c0413117b91e",
+   "after": "ff060b37aff46ed540cad7fc57ed09196503f2e0681ece8ceca7c0413117b91e",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 1861124
+  },
+  "fly2": {
+   "before": "33579a90fa299cdccdfc849cf46543568c19a4238961fc3f4f60ffe9392cf2d7",
+   "after": "33579a90fa299cdccdfc849cf46543568c19a4238961fc3f4f60ffe9392cf2d7",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 1876748
+  },
+  "fly3": {
+   "before": "e067c870d14cfc486e68484b827cbd847be19e54a8bb2eab136e99389fb04670",
+   "after": "e067c870d14cfc486e68484b827cbd847be19e54a8bb2eab136e99389fb04670",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 1938401
+  },
+  "fly4": {
+   "before": "fd78ecfd8d3812b01d7fb0a747e04e8b31adb1850286917d667357b7aa1419de",
+   "after": "fd78ecfd8d3812b01d7fb0a747e04e8b31adb1850286917d667357b7aa1419de",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 2125067
+  },
+  "fly5": {
+   "before": "f09d610f467c70c755fa208e68daa2d73b7a5ec339f03c691ba06cbb375b2f6f",
+   "after": "f09d610f467c70c755fa208e68daa2d73b7a5ec339f03c691ba06cbb375b2f6f",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 2901471
+  },
+  "fly6": {
+   "before": "7521643260d6b6ab4a66727dbc2166fb4a7523093abd2510afc3456c59092206",
+   "after": "7521643260d6b6ab4a66727dbc2166fb4a7523093abd2510afc3456c59092206",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 3982672
+  },
+  "fly7": {
+   "before": "716388062950ec3236095bf6c64784f1e3aad9ab2cfeaaf50dc7221569499034",
+   "after": "716388062950ec3236095bf6c64784f1e3aad9ab2cfeaaf50dc7221569499034",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 3768902
+  },
+  "fly8": {
+   "before": "ea821c14d98f9ea5d2510ca8ba6c671af61c27136775ad3cbcdb101c2d823570",
+   "after": "ea821c14d98f9ea5d2510ca8ba6c671af61c27136775ad3cbcdb101c2d823570",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 3028350
+  },
+  "coarse": {
+   "before": "1f5982a5361b2cd75aec5f96339804a12a6e97ae123d9ba5641ae49a7507d818",
+   "after": "1f5982a5361b2cd75aec5f96339804a12a6e97ae123d9ba5641ae49a7507d818",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 3455462
+  },
+  "normal": {
+   "before": "084642943a070ed31b8c179ffefd007635b0b75ab673654c93ebd1365f11585e",
+   "after": "084642943a070ed31b8c179ffefd007635b0b75ab673654c93ebd1365f11585e",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 3556340
+  },
+  "warm": {
+   "before": "00f1d47204406719b68c7b460604a5eae8b77a1669a32b8b81a56bbad4a32a79",
+   "after": "00f1d47204406719b68c7b460604a5eae8b77a1669a32b8b81a56bbad4a32a79",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 3556340
+  },
+  "bright": {
+   "before": "ab1ae670f1ff74f394c20b208d115b99d3b04e8275e5525172927776162e67e5",
+   "after": "ab1ae670f1ff74f394c20b208d115b99d3b04e8275e5525172927776162e67e5",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 3556340
+  },
+  "flat": {
+   "before": "5ec648a955f4425acc14bbce7a57dcc12a531cc0845afd5f2d493101c68e424c",
+   "after": "5ec648a955f4425acc14bbce7a57dcc12a531cc0845afd5f2d493101c68e424c",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 2390226
+  },
+  "A": {
+   "before": "56d784d6f43bc939e43b8b7ba17ed661c9282f10c6dcd819b54d89d8336299d0",
+   "after": "56d784d6f43bc939e43b8b7ba17ed661c9282f10c6dcd819b54d89d8336299d0",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 3555702
+  },
+  "B": {
+   "before": "ce791f783ac82d7e5437a0904a06c69dcf28b11ea5680ccbbfdc1e1f14d9bef8",
+   "after": "ce791f783ac82d7e5437a0904a06c69dcf28b11ea5680ccbbfdc1e1f14d9bef8",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 3556340
+  },
+  "C": {
+   "before": "084642943a070ed31b8c179ffefd007635b0b75ab673654c93ebd1365f11585e",
+   "after": "084642943a070ed31b8c179ffefd007635b0b75ab673654c93ebd1365f11585e",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 3556340
+  },
+  "off": {
+   "before": "dc69d9c9987ba9cd362f97494693f93db17e0ce48f4f9e74184668a504c4a213",
+   "after": "dc69d9c9987ba9cd362f97494693f93db17e0ce48f4f9e74184668a504c4a213",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 3556340
+  },
+  "bloom": {
+   "before": "9ab99c29b5acf1ff703d7f5da6b2b96ae6a6ad6d765ed5f59248f8cc4c364099",
+   "after": "9ab99c29b5acf1ff703d7f5da6b2b96ae6a6ad6d765ed5f59248f8cc4c364099",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 3556340
+  },
+  "home": {
+   "before": "cb3f45584709e818a003febbb0911599bddf58a40edf6afb3878ce0880e0f4e4",
+   "after": "cb3f45584709e818a003febbb0911599bddf58a40edf6afb3878ce0880e0f4e4",
+   "pixels": 0,
+   "peak": 0,
+   "triangles": 3726680
+  }
+ },
+ "browser": "158.0.8127.108",
+ "errors": []
+}

@@ -1,0 +1,108 @@
+{
+ "browser": "158.0.8127.108",
+ "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A7A8) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+ "old": {
+  "sha": "105416f16a2cab4ec521e5e4c39ac1ae222ff35ed7e94fd6a21566e7032a5bf1",
+  "start": 3951.449999999255,
+  "idle": 34,
+  "writeHome": 946556,
+  "writeFly": 866060,
+  "Home": {
+   "fps": 31.041440322839954,
+   "mean": 32.21499999999069,
+   "p95": 34,
+   "calls": 217,
+   "triangles": 2755491,
+   "geometries": 218,
+   "textures": 14
+  },
+  "Wing": {
+   "fps": 43.88009763316344,
+   "mean": 22.78937500002794,
+   "p95": 24.400000005960464,
+   "calls": 166,
+   "triangles": 1952985,
+   "geometries": 221,
+   "textures": 14
+  },
+  "Violets": {
+   "fps": 51.02528940913611,
+   "mean": 19.59812499997206,
+   "p95": 20.69999999552965,
+   "calls": 85,
+   "triangles": 1064773,
+   "geometries": 223,
+   "textures": 14
+  },
+  "Water": {
+   "fps": 36.57895338468382,
+   "mean": 27.338125000009313,
+   "p95": 28.299999997019768,
+   "calls": 175,
+   "triangles": 3418346,
+   "geometries": 223,
+   "textures": 14
+  },
+  "Fly": {
+   "fps": 32.13109486709605,
+   "mean": 31.12249999996275,
+   "p95": 41.5,
+   "calls": 181.125,
+   "triangles": 2707321.875,
+   "geometries": 223,
+   "textures": 14
+  }
+ },
+ "new": {
+  "sha": "06de0b1b34c7808c6bbc046172226f6d75f77584a5cdb75dbaa648b1ec726beb",
+  "start": 4040.5,
+  "idle": 0,
+  "writeHome": 29052,
+  "writeFly": 228866.4,
+  "Home": {
+   "fps": 31.231700175678316,
+   "mean": 32.01875,
+   "p95": 34.100000001490116,
+   "calls": 217,
+   "triangles": 2755491,
+   "geometries": 219,
+   "textures": 14
+  },
+  "Wing": {
+   "fps": 44.31764673299506,
+   "mean": 22.564374999981375,
+   "p95": 23.799999997019768,
+   "calls": 166,
+   "triangles": 1952985,
+   "geometries": 222,
+   "textures": 14
+  },
+  "Violets": {
+   "fps": 51.101884381864984,
+   "mean": 19.568750000046567,
+   "p95": 20.799999997019768,
+   "calls": 85,
+   "triangles": 1064773,
+   "geometries": 224,
+   "textures": 14
+  },
+  "Water": {
+   "fps": 37.5586854459437,
+   "mean": 26.625000000046565,
+   "p95": 27.799999997019768,
+   "calls": 175,
+   "triangles": 3418346,
+   "geometries": 224,
+   "textures": 14
+  },
+  "Fly": {
+   "fps": 32.265870775206935,
+   "mean": 30.992499999981373,
+   "p95": 41.29999999701977,
+   "calls": 181.125,
+   "triangles": 2707321.875,
+   "geometries": 224,
+   "textures": 14
+  }
+ }
+}
